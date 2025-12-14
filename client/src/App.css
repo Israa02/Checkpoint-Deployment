@@ -1,0 +1,40 @@
+body {
+  background: #fff0f6;
+  font-family: "Poppins", sans-serif;
+}
+
+.app {
+  max-width: 400px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  color: #d63384;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 20px;
+  border: none;
+  margin-bottom: 10px;
+}
+
+button {
+  background: #ff85a2;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  color: white;
+  cursor: pointer;
+}
+
+.card {
+  background: white;
+  padding: 12px;
+  border-radius: 15px;
+  margin: 8px 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
